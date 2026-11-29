@@ -7,7 +7,7 @@ import os
 import tempfile
 import subprocess
 
-APP_VERSION = "1.0.0"
+APP_VERSION = "0.9.0"  # version inférieure
 
 # URL of a JSON file describing the latest release.
 # Format: {"version": "1.1.0", "url": "https://.../BudgetFamilial_Setup.exe", "notes": "..."}
